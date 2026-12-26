@@ -18,7 +18,7 @@ saving and loading during a fight, and how the sounds come across.
 ## Requirements
 
 - SKSE64 and Address Library for SKSE Plugins. In VR also Skyrim VR ESL Support, since `TerrorsOfTheVoid.esp` is a light plugin
-- [Dark Light](https://github.com/jturnley/DarkLight) 1.2.0 or newer, which draws the darkness, and what it needs (Community Shaders or a fork). Without it the creatures, their
+- [Dark Light](https://www.nexusmods.com/skyrimspecialedition/mods/205332) 1.2.0 or newer ([source](https://github.com/jturnley/DarkLight)), which draws the darkness, and what it needs (Community Shaders or a fork). Without it the creatures, their
   attacks and their damage all work, but they are plain black models with a little smoke, and most attacks cannot be seen coming
 - Shader Bridge (optional), which takes the last reflections off the black models. It does nothing in VR
 - SKSE Menu Framework (optional), for the settings in game. They are saved in `Data/SKSE/Plugins/TerrorsOfTheVoid.json`

@@ -1,5 +1,6 @@
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Saint. With the Modding and Linking exceptions in EXCEPTIONS.md.
 // Dark Light - the interface for other SKSE plugins. Copy this header into your plugin.
-// Copyright (C) 2026 Saint. GPL-3.0-or-later with the Modding and Linking exceptions, like Dark Light.
 //
 // A body of darkness is a shape made of capsules that absorbs light: dark inside, smoke streaming from its skin, and the surroundings
 // dimmed within its reach. It can have up to two glowing points, and a mesh of the game can be drawn pure black in its place.

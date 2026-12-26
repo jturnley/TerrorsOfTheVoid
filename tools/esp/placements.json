@@ -1,0 +1,294 @@
+{
+ "about": [
+   "Written by find_placements.py; change SITES there, not this file. Placements.cs makes the records from it.",
+   "npc: EditorID without TOTV_. position: x, y, z on the navmesh (Motes 40 higher). yaw: degrees clockwise from north, towards where a visitor comes from.",
+   "onFoot: units from the way in; deep: the same as a share of the farthest point of the cell; room: units to the nearest edge of the floor (512 = more).",
+   "ambush: linked to a DLC1GroundAmbush01 at the same spot. ref: a persistent King or Queen, by EditorID."
+ ]
+ ,"sites": [
+  {"site": "Forelhost", "why": "largest barrow, resets", "cells": ["Forelhost01", "Forelhost02", "Forelhost03"], "neverResets": false, "holds": "1 King, 2 Husk, 3 Shadow", "refs": [
+    {"npc": "King_Greatsword_Cold", "role": "last hall", "cell": "022F52:Skyrim.esm", "cellName": "Forelhost03", "outside": false, "position": [1985.1, 1253.7, 2176.0], "yaw": 262.9, "onFoot": 31982, "deep": 0.94, "room": 144, "ref": "REF_King1"},
+    {"npc": "Husk_Sword_Ambush", "role": "rises from the ground", "cell": "01527F:Skyrim.esm", "cellName": "Forelhost01", "outside": false, "position": [-1520.7, 1422.7, 8.5], "yaw": 1.0, "onFoot": 9553, "deep": 0.54, "room": 136, "ambush": true},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "022F53:Skyrim.esm", "cellName": "Forelhost02", "outside": false, "position": [719.4, 2413.1, -731.3], "yaw": 354.5, "onFoot": 5985, "deep": 0.26, "room": 138, "ambush": false},
+    {"npc": "Shadow_Greatsword", "role": "guard", "cell": "022F53:Skyrim.esm", "cellName": "Forelhost02", "outside": false, "position": [2446.2, -486.8, -1658.3], "yaw": 324.9, "onFoot": 19480, "deep": 0.83, "room": 68, "ambush": false},
+    {"npc": "Shadow_Greatsword_Ambush", "role": "rises from the ground", "cell": "022F52:Skyrim.esm", "cellName": "Forelhost03", "outside": false, "position": [-1299.0, 6100.5, 491.9], "yaw": 1.5, "onFoot": 11373, "deep": 0.33, "room": 285, "ambush": true},
+    {"npc": "Shadow_Axe", "role": "guard, a pair with the one before", "cell": "022F52:Skyrim.esm", "cellName": "Forelhost03", "outside": false, "position": [-1059.5, 5885.5, 479.3], "yaw": 2.3, "onFoot": 11498, "deep": 0.34, "room": 252, "ambush": false}
+  ]},
+  {"site": "Volskygge", "why": "large dragon priest barrow, resets", "cells": ["Volskygge01", "Volskygge02"], "neverResets": false, "holds": "1 King, 3 Husk, 2 Shadow, 1 Mote", "refs": [
+    {"npc": "King_Battleaxe_Poison", "role": "last hall", "cell": "02471A:Skyrim.esm", "cellName": "Volskygge02", "outside": false, "position": [-3241.0, -70.7, 896.0], "yaw": 170.4, "onFoot": 66463, "deep": 0.92, "room": 284, "ref": "REF_King2"},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "0151FC:Skyrim.esm", "cellName": "Volskygge01", "outside": false, "position": [-885.0, 1076.2, 59.2], "yaw": 332.2, "onFoot": 12027, "deep": 0.33, "room": 119, "ambush": false},
+    {"npc": "Husk_Axe_Ambush", "role": "rises from the ground", "cell": "0151FC:Skyrim.esm", "cellName": "Volskygge01", "outside": false, "position": [-4248.6, -3441.6, -702.9], "yaw": 357.3, "onFoot": 31506, "deep": 0.86, "room": 185, "ambush": true},
+    {"npc": "Husk_SwordShield", "role": "guard", "cell": "02471A:Skyrim.esm", "cellName": "Volskygge02", "outside": false, "position": [-2325.0, 4547.0, -1156.4], "yaw": 193.9, "onFoot": 17950, "deep": 0.25, "room": 147, "ambush": false},
+    {"npc": "Shadow_Battleaxe_Cold", "role": "guard", "cell": "02471A:Skyrim.esm", "cellName": "Volskygge02", "outside": false, "position": [3701.6, 1501.6, -290.3], "yaw": 294.6, "onFoot": 37354, "deep": 0.52, "room": 131, "ambush": false},
+    {"npc": "Shadow_Bow_Ambush", "role": "rises from the ground", "cell": "02471A:Skyrim.esm", "cellName": "Volskygge02", "outside": false, "position": [-3215.8, -4751.5, 761.5], "yaw": 112.0, "onFoot": 59599, "deep": 0.83, "room": 106, "ambush": true},
+    {"npc": "Mote", "role": "alone", "cell": "0151FC:Skyrim.esm", "cellName": "Volskygge01", "outside": false, "position": [-4688.1, 2613.8, 680.8], "yaw": 315.2, "onFoot": 3422, "deep": 0.09, "room": 314}
+  ]},
+  {"site": "Ragnvald", "why": "large dragon priest barrow, never resets", "cells": ["Ragnvald01", "Ragnvald02", "Ragnvald03"], "neverResets": true, "holds": "1 King, 2 Husk, 2 Shadow, 1 Mote", "refs": [
+    {"npc": "King_Battleaxe_Cold", "role": "last hall", "cell": "01D09A:Skyrim.esm", "cellName": "Ragnvald03", "outside": false, "position": [-129.6, 2196.6, 6784.0], "yaw": 123.9, "onFoot": 12604, "deep": 0.56, "room": 232, "ref": "REF_King3"},
+    {"npc": "Husk_Axe", "role": "guard", "cell": "01522A:Skyrim.esm", "cellName": "Ragnvald01", "outside": false, "position": [813.4, -492.2, 377.2], "yaw": 3.5, "onFoot": 8806, "deep": 0.34, "room": 148, "ambush": false},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "01522A:Skyrim.esm", "cellName": "Ragnvald01", "outside": false, "position": [1465.6, 7402.5, -114.7], "yaw": 196.6, "onFoot": 23542, "deep": 0.92, "room": 111, "ambush": false},
+    {"npc": "Shadow_SwordShield_Ambush", "role": "rises from the ground", "cell": "01B7C0:Skyrim.esm", "cellName": "Ragnvald02", "outside": false, "position": [-373.2, -187.6, 4565.3], "yaw": 201.5, "onFoot": 15200, "deep": 0.71, "room": 191, "ambush": true},
+    {"npc": "Shadow_Greatsword", "role": "guard, a pair with the one before", "cell": "01B7C0:Skyrim.esm", "cellName": "Ragnvald02", "outside": false, "position": [-69.2, -211.6, 4552.0], "yaw": 256.9, "onFoot": 15598, "deep": 0.73, "room": 105, "ambush": false},
+    {"npc": "Mote", "role": "alone", "cell": "01522A:Skyrim.esm", "cellName": "Ragnvald01", "outside": false, "position": [1604.4, 4981.4, -472.0], "yaw": 13.3, "onFoot": 21139, "deep": 0.83, "room": 285}
+  ]},
+  {"site": "Valthume", "why": "large dragon priest barrow, never resets", "cells": ["Valthume00", "Valthume01", "Valthume02"], "neverResets": true, "holds": "1 King, 2 Husk, 2 Shadow, 1 Mote", "refs": [
+    {"npc": "King_Greatsword_Poison", "role": "last hall", "cell": "0336FB:Skyrim.esm", "cellName": "Valthume02", "outside": false, "position": [-1981.0, -4767.8, 7034.4], "yaw": 91.8, "onFoot": 34276, "deep": 0.83, "room": 144, "ref": "REF_King4"},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "033D68:Skyrim.esm", "cellName": "Valthume01", "outside": false, "position": [624.9, 5001.0, -128.1], "yaw": 247.6, "onFoot": 7589, "deep": 0.22, "room": 106, "ambush": false},
+    {"npc": "Husk_Battleaxe_Ambush", "role": "rises from the ground", "cell": "033D68:Skyrim.esm", "cellName": "Valthume01", "outside": false, "position": [-2847.4, 12654.0, -896.3], "yaw": 106.3, "onFoot": 26025, "deep": 0.74, "room": 188, "ambush": true},
+    {"npc": "Shadow_Battleaxe_Poison", "role": "guard", "cell": "0336FB:Skyrim.esm", "cellName": "Valthume02", "outside": false, "position": [4798.8, 1538.8, 7548.0], "yaw": 355.0, "onFoot": 10256, "deep": 0.25, "room": 94, "ambush": false},
+    {"npc": "Shadow_SwordShield", "role": "guard, a pair with the one before", "cell": "0336FB:Skyrim.esm", "cellName": "Valthume02", "outside": false, "position": [4794.9, 1962.7, 7552.0], "yaw": 295.8, "onFoot": 9777, "deep": 0.24, "room": 108, "ambush": false},
+    {"npc": "Mote", "role": "alone", "cell": "08CDEE:Skyrim.esm", "cellName": "Valthume00", "outside": false, "position": [-3934.7, 1378.1, -2250.5], "yaw": 124.8, "onFoot": 3472, "deep": 0.59, "room": 65}
+  ]},
+  {"site": "HighGateRuins", "why": "dragon priest barrow, resets; the King stands before the priest's own chamber", "cells": ["HighGateRuins01", "HighGateRuins02"], "neverResets": false, "holds": "1 King, 3 Husk, 2 Shadow", "refs": [
+    {"npc": "King_Greatsword_Cold", "role": "last hall", "cell": "02F83E:Skyrim.esm", "cellName": "HighGateRuins02", "outside": false, "position": [-135.7, -3288.9, -635.5], "yaw": 235.9, "onFoot": 25858, "deep": 0.94, "room": 140, "ref": "REF_King5"},
+    {"npc": "Husk_Axe_Cold_Ambush", "role": "rises from the ground", "cell": "015262:Skyrim.esm", "cellName": "HighGateRuins01", "outside": false, "position": [-344.5, 3494.7, 256.0], "yaw": 96.6, "onFoot": 6395, "deep": 0.21, "room": 179, "ambush": true},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "015262:Skyrim.esm", "cellName": "HighGateRuins01", "outside": false, "position": [3804.7, 7570.9, 256.0], "yaw": 252.0, "onFoot": 16632, "deep": 0.54, "room": 85, "ambush": false},
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "015262:Skyrim.esm", "cellName": "HighGateRuins01", "outside": false, "position": [3354.0, 11075.8, 256.0], "yaw": 196.2, "onFoot": 28312, "deep": 0.93, "room": 176, "ambush": false},
+    {"npc": "Shadow_Sword_Ambush", "role": "rises from the ground", "cell": "02F83E:Skyrim.esm", "cellName": "HighGateRuins02", "outside": false, "position": [1340.6, 1180.0, -631.7], "yaw": 111.8, "onFoot": 8867, "deep": 0.32, "room": 109, "ambush": true},
+    {"npc": "Shadow_Axe", "role": "guard", "cell": "02F83E:Skyrim.esm", "cellName": "HighGateRuins02", "outside": false, "position": [-1945.2, -1952.3, -655.3], "yaw": 60.0, "onFoot": 20629, "deep": 0.75, "room": 103, "ambush": false}
+  ]},
+  {"site": "ShroudHearthBarrow", "why": "resets", "cells": ["ShroudHearthBarrow01", "ShroudHearthBarrow02"], "neverResets": false, "holds": "1 Spectre, 3 Husk, 1 Shadow", "refs": [
+    {"npc": "Spectre_Bow_Cold", "role": "last room", "cell": "0D9DC7:Skyrim.esm", "cellName": "ShroudHearthBarrow02", "outside": false, "position": [-1422.6, 3809.6, -963.9], "yaw": 39.0, "onFoot": 12696, "deep": 0.91, "room": 153, "ambush": false},
+    {"npc": "Husk_Greatsword_Ambush", "role": "rises from the ground", "cell": "06CCBB:Skyrim.esm", "cellName": "ShroudHearthBarrow01", "outside": false, "position": [-1166.0, 6385.4, -1702.5], "yaw": 85.1, "onFoot": 9014, "deep": 0.23, "room": 164, "ambush": true},
+    {"npc": "Husk_SwordShield", "role": "guard", "cell": "06CCBB:Skyrim.esm", "cellName": "ShroudHearthBarrow01", "outside": false, "position": [-2830.8, 1811.9, -1823.9], "yaw": 0.2, "onFoot": 20091, "deep": 0.52, "room": 75, "ambush": false},
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "06CCBB:Skyrim.esm", "cellName": "ShroudHearthBarrow01", "outside": false, "position": [-945.5, -708.0, -2143.6], "yaw": 352.1, "onFoot": 32135, "deep": 0.83, "room": 116, "ambush": false},
+    {"npc": "Shadow_Bow_Cold_Ambush", "role": "rises from the ground", "cell": "0D9DC7:Skyrim.esm", "cellName": "ShroudHearthBarrow02", "outside": false, "position": [2053.1, 1324.7, -1675.9], "yaw": 176.4, "onFoot": 4734, "deep": 0.34, "room": 120, "ambush": true}
+  ]},
+  {"site": "ForsakenCave", "why": "resets", "cells": ["ForsakenCave01", "ForsakenCave02"], "neverResets": false, "holds": "1 Spectre, 2 Husk, 1 Shadow, 1 Mote", "refs": [
+    {"npc": "Spectre_Axe_Poison", "role": "last room", "cell": "02FD85:Skyrim.esm", "cellName": "ForsakenCave02", "outside": false, "position": [-2392.1, 1742.3, -718.6], "yaw": 79.6, "onFoot": 32423, "deep": 0.87, "room": 130, "ambush": false},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "01527E:Skyrim.esm", "cellName": "ForsakenCave01", "outside": false, "position": [-4279.9, 852.1, -1672.4], "yaw": 159.0, "onFoot": 13730, "deep": 0.34, "room": 77, "ambush": false},
+    {"npc": "Husk_Battleaxe_Ambush", "role": "rises from the ground", "cell": "02FD85:Skyrim.esm", "cellName": "ForsakenCave02", "outside": false, "position": [518.8, 1110.6, -780.5], "yaw": 118.2, "onFoot": 27330, "deep": 0.73, "room": 140, "ambush": true},
+    {"npc": "Shadow_Greatsword", "role": "guard", "cell": "02FD85:Skyrim.esm", "cellName": "ForsakenCave02", "outside": false, "position": [-211.9, 1923.9, -783.2], "yaw": 102.6, "onFoot": 29454, "deep": 0.79, "room": 90, "ambush": false},
+    {"npc": "Mote", "role": "alone", "cell": "01527E:Skyrim.esm", "cellName": "ForsakenCave01", "outside": false, "position": [-897.5, -413.6, -835.1], "yaw": 107.4, "onFoot": 6910, "deep": 0.17, "room": 247}
+  ]},
+  {"site": "SilverdriftLair", "why": "resets", "cells": ["SilverdriftLair01"], "neverResets": false, "holds": "1 Spectre, 2 Husk, 1 Shadow", "refs": [
+    {"npc": "Spectre_Bow_Cold", "role": "last room", "cell": "015210:Skyrim.esm", "cellName": "SilverdriftLair01", "outside": false, "position": [238.8, 3398.1, 76.4], "yaw": 165.1, "onFoot": 14737, "deep": 0.6, "room": 138, "ambush": false},
+    {"npc": "Husk_SwordShield_Ambush", "role": "rises from the ground", "cell": "015210:Skyrim.esm", "cellName": "SilverdriftLair01", "outside": false, "position": [-3037.2, 4335.3, -561.6], "yaw": 276.0, "onFoot": 4260, "deep": 0.17, "room": 128, "ambush": true},
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "015210:Skyrim.esm", "cellName": "SilverdriftLair01", "outside": false, "position": [809.7, 5788.0, -824.5], "yaw": 231.1, "onFoot": 12432, "deep": 0.5, "room": 163, "ambush": false},
+    {"npc": "Shadow_SwordShield", "role": "guard", "cell": "015210:Skyrim.esm", "cellName": "SilverdriftLair01", "outside": false, "position": [1692.9, 8060.9, -1209.2], "yaw": 170.0, "onFoot": 19354, "deep": 0.79, "room": 82, "ambush": false}
+  ]},
+  {"site": "Volunruud", "why": "resets", "cells": ["Volunruud01", "Volunruud02"], "neverResets": false, "holds": "1 Spectre, 2 Husk, 1 Shadow", "refs": [
+    {"npc": "Spectre_Sword_Poison", "role": "last room", "cell": "02031A:Skyrim.esm", "cellName": "Volunruud02", "outside": false, "position": [-95.0, 800.8, 117.4], "yaw": 10.4, "onFoot": 9082, "deep": 0.86, "room": 230, "ambush": false},
+    {"npc": "Husk_Sword_Poison_Ambush", "role": "rises from the ground", "cell": "0151FB:Skyrim.esm", "cellName": "Volunruud01", "outside": false, "position": [231.7, -1403.7, 171.4], "yaw": 183.9, "onFoot": 4000, "deep": 0.23, "room": 205, "ambush": true},
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "0151FB:Skyrim.esm", "cellName": "Volunruud01", "outside": false, "position": [3198.2, -1574.6, 130.4], "yaw": 40.2, "onFoot": 12170, "deep": 0.71, "room": 148, "ambush": false},
+    {"npc": "Shadow_Greatsword_Ambush", "role": "rises from the ground", "cell": "02031A:Skyrim.esm", "cellName": "Volunruud02", "outside": false, "position": [-1596.4, 1215.4, 128.1], "yaw": 201.4, "onFoot": 5275, "deep": 0.5, "room": 118, "ambush": true}
+  ]},
+  {"site": "Ansilvund", "why": "resets", "cells": ["Ansilvund01", "Ansilvund02"], "neverResets": false, "holds": "1 Spectre, 2 Husk, 1 Shadow", "refs": [
+    {"npc": "Spectre_Axe_Cold", "role": "last room", "cell": "01F358:Skyrim.esm", "cellName": "Ansilvund02", "outside": false, "position": [5358.0, 1280.5, 8192.0], "yaw": 35.0, "onFoot": 39114, "deep": 0.95, "room": 192, "ambush": false},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "0152C0:Skyrim.esm", "cellName": "Ansilvund01", "outside": false, "position": [-4.5, 4512.7, -260.7], "yaw": 341.6, "onFoot": 15289, "deep": 0.38, "room": 85, "ambush": false},
+    {"npc": "Husk_Axe_Ambush", "role": "rises from the ground", "cell": "01F358:Skyrim.esm", "cellName": "Ansilvund02", "outside": false, "position": [453.2, 3322.4, 7141.9], "yaw": 96.8, "onFoot": 4370, "deep": 0.11, "room": 120, "ambush": true},
+    {"npc": "Shadow_SwordShield_Poison", "role": "guard", "cell": "01F358:Skyrim.esm", "cellName": "Ansilvund02", "outside": false, "position": [4095.8, 6015.7, 7645.0], "yaw": 222.0, "onFoot": 26631, "deep": 0.65, "room": 128, "ambush": false}
+  ]},
+  {"site": "IronbindBarrow", "why": "never resets, so a small group", "cells": ["IronbindBarrow01"], "neverResets": true, "holds": "1 Spectre, 2 Husk", "refs": [
+    {"npc": "Spectre_Battleaxe_Poison", "role": "last room", "cell": "035604:Skyrim.esm", "cellName": "IronbindBarrow01", "outside": false, "position": [4403.2, 5420.2, -1308.6], "yaw": 238.0, "onFoot": 41822, "deep": 0.85, "room": 145, "ambush": false},
+    {"npc": "Husk_Bow_Ambush", "role": "rises from the ground", "cell": "035604:Skyrim.esm", "cellName": "IronbindBarrow01", "outside": false, "position": [452.6, -2863.0, -522.9], "yaw": 184.1, "onFoot": 11012, "deep": 0.22, "room": 204, "ambush": true},
+    {"npc": "Husk_Axe", "role": "guard", "cell": "035604:Skyrim.esm", "cellName": "IronbindBarrow01", "outside": false, "position": [306.9, 3049.2, -1182.9], "yaw": 320.4, "onFoot": 32990, "deep": 0.67, "room": 188, "ambush": false}
+  ]},
+  {"site": "VahloksTomb", "why": "large tomb on Solstheim, never resets", "cells": ["DLC2VahloksTomb01"], "neverResets": true, "holds": "1 Spectre, 3 Husk", "refs": [
+    {"npc": "Spectre_Sword_Cold", "role": "last room", "cell": "0142EF:Dragonborn.esm", "cellName": "DLC2VahloksTomb01", "outside": false, "position": [-1296.4, -8969.5, 756.0], "yaw": 99.6, "onFoot": 35218, "deep": 0.89, "room": 141, "ambush": false},
+    {"npc": "Husk_SwordShield_Ambush", "role": "rises from the ground", "cell": "0142EF:Dragonborn.esm", "cellName": "DLC2VahloksTomb01", "outside": false, "position": [9184.9, 2154.7, 543.0], "yaw": 8.7, "onFoot": 6708, "deep": 0.17, "room": 121, "ambush": true},
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "0142EF:Dragonborn.esm", "cellName": "DLC2VahloksTomb01", "outside": false, "position": [6001.2, -637.4, 438.1], "yaw": 18.0, "onFoot": 18304, "deep": 0.46, "room": 156, "ambush": false},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "0142EF:Dragonborn.esm", "cellName": "DLC2VahloksTomb01", "outside": false, "position": [2555.1, -8994.1, -273.2], "yaw": 79.6, "onFoot": 29672, "deep": 0.75, "room": 202, "ambush": false}
+  ]},
+  {"site": "SnowVeilSanctum", "why": "none of Mihail's; never resets", "cells": ["SnowVeilSanctum02"], "neverResets": true, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Battleaxe_Ambush", "role": "rises from the ground", "cell": "025E24:Skyrim.esm", "cellName": "SnowVeilSanctum02", "outside": false, "position": [4180.8, -3193.8, 438.1], "yaw": 207.5, "onFoot": 4529, "deep": 0.18, "room": 133, "ambush": true},
+    {"npc": "Husk_Battleaxe_Cold", "role": "guard", "cell": "025E24:Skyrim.esm", "cellName": "SnowVeilSanctum02", "outside": false, "position": [1611.1, -2461.6, 471.7], "yaw": 359.3, "onFoot": 11787, "deep": 0.47, "room": 140, "ambush": false},
+    {"npc": "Shadow_SwordShield", "role": "guard", "cell": "025E24:Skyrim.esm", "cellName": "SnowVeilSanctum02", "outside": false, "position": [1058.5, -673.5, 191.5], "yaw": 15.4, "onFoot": 18391, "deep": 0.74, "room": 101, "ambush": false}
+  ]},
+  {"site": "Yngvild", "why": "none of Mihail's; haunted, never resets", "cells": ["Yngvild01", "Yngvild02"], "neverResets": true, "holds": "1 Maiden, 2 Mote, 2 Husk, 1 Shadow", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "0227B9:Skyrim.esm", "cellName": "Yngvild02", "outside": false, "position": [-3608.1, -2065.4, 4765.6], "yaw": 256.1, "onFoot": 13379, "deep": 0.8, "room": 193},
+    {"npc": "Mote", "role": "around her", "cell": "0227B9:Skyrim.esm", "cellName": "Yngvild02", "outside": false, "position": [-4330.8, -2100.1, 4805.6], "yaw": 25.0, "onFoot": 12468, "deep": 0.75, "room": 85},
+    {"npc": "Mote", "role": "around her", "cell": "0227B9:Skyrim.esm", "cellName": "Yngvild02", "outside": false, "position": [-3662.8, -1372.1, 4826.9], "yaw": 18.9, "onFoot": 10606, "deep": 0.64, "room": 68},
+    {"npc": "Husk_Axe_Ambush", "role": "rises from the ground", "cell": "0151F4:Skyrim.esm", "cellName": "Yngvild01", "outside": false, "position": [-7398.9, 3484.7, 2203.5], "yaw": 145.0, "onFoot": 8606, "deep": 0.22, "room": 227, "ambush": true},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "0151F4:Skyrim.esm", "cellName": "Yngvild01", "outside": false, "position": [197.5, 4791.4, 692.0], "yaw": 88.2, "onFoot": 27047, "deep": 0.7, "room": 144, "ambush": false},
+    {"npc": "Shadow_Greatsword", "role": "guard", "cell": "0227B9:Skyrim.esm", "cellName": "Yngvild02", "outside": false, "position": [-2663.4, 901.9, 4928.9], "yaw": 108.3, "onFoot": 6305, "deep": 0.38, "room": 199, "ambush": false}
+  ]},
+  {"site": "Angarvunde", "why": "never resets", "cells": ["Angarvunde01", "Angarvunde02", "Angarvunde03"], "neverResets": true, "holds": "3 Husk, 1 Shadow, 1 Mote", "refs": [
+    {"npc": "Husk_Sword_Ambush", "role": "rises from the ground", "cell": "0152C1:Skyrim.esm", "cellName": "Angarvunde01", "outside": false, "position": [3874.6, -5058.6, -848.0], "yaw": 296.5, "onFoot": 11225, "deep": 0.6, "room": 159, "ambush": true},
+    {"npc": "Husk_Axe", "role": "guard", "cell": "02D525:Skyrim.esm", "cellName": "Angarvunde02", "outside": false, "position": [-2363.6, -3694.4, -1981.6], "yaw": 344.2, "onFoot": 17352, "deep": 0.48, "room": 176, "ambush": false},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "02D524:Skyrim.esm", "cellName": "Angarvunde03", "outside": false, "position": [7955.9, -6491.6, -858.9], "yaw": 286.7, "onFoot": 2306, "deep": 0.06, "room": 186, "ambush": false},
+    {"npc": "Shadow_Greatsword_Ambush", "role": "rises from the ground", "cell": "02D524:Skyrim.esm", "cellName": "Angarvunde03", "outside": false, "position": [2899.7, -6442.3, -3039.1], "yaw": 279.9, "onFoot": 24849, "deep": 0.64, "room": 102, "ambush": true},
+    {"npc": "Mote", "role": "alone", "cell": "0152C1:Skyrim.esm", "cellName": "Angarvunde01", "outside": false, "position": [4306.6, -9755.3, -1210.1], "yaw": 345.5, "onFoot": 18140, "deep": 0.96, "room": 239}
+  ]},
+  {"site": "DeadMensRespite", "why": "resets", "cells": ["DeadMensRespite01"], "neverResets": false, "holds": "2 Husk, 1 Shadow, 1 Mote", "refs": [
+    {"npc": "Husk_SwordShield", "role": "guard", "cell": "01529D:Skyrim.esm", "cellName": "DeadMensRespite01", "outside": false, "position": [-2264.2, 8783.9, -235.2], "yaw": 271.9, "onFoot": 3307, "deep": 0.11, "room": 67, "ambush": false},
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "01529D:Skyrim.esm", "cellName": "DeadMensRespite01", "outside": false, "position": [-2744.5, 3653.1, -1008.6], "yaw": 335.2, "onFoot": 13530, "deep": 0.46, "room": 139, "ambush": false},
+    {"npc": "Shadow_Bow_Cold_Ambush", "role": "rises from the ground", "cell": "01529D:Skyrim.esm", "cellName": "DeadMensRespite01", "outside": false, "position": [-2431.6, 200.7, -1127.2], "yaw": 94.1, "onFoot": 20170, "deep": 0.68, "room": 151, "ambush": true},
+    {"npc": "Mote", "role": "alone", "cell": "01529D:Skyrim.esm", "cellName": "DeadMensRespite01", "outside": false, "position": [-328.8, 2776.0, -673.2], "yaw": 15.9, "onFoot": 13775, "deep": 0.46, "room": 128}
+  ]},
+  {"site": "Folgunthur", "why": "never resets, so a small group", "cells": ["Folgunthur01", "Folgunthur02"], "neverResets": true, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_Axe", "role": "guard", "cell": "015280:Skyrim.esm", "cellName": "Folgunthur01", "outside": false, "position": [5980.6, 8346.0, 813.6], "yaw": 0.5, "onFoot": 10773, "deep": 0.35, "room": 84, "ambush": false},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "0AB531:Skyrim.esm", "cellName": "Folgunthur02", "outside": false, "position": [68.8, -5442.7, -449.0], "yaw": 199.2, "onFoot": 2661, "deep": 0.23, "room": 224, "ambush": false}
+  ]},
+  {"site": "GeirmundsHall", "why": "never resets, so a small group", "cells": ["GeirmundsHall01"], "neverResets": true, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Battleaxe_Poison_Ambush", "role": "rises from the ground", "cell": "0A5A71:Skyrim.esm", "cellName": "GeirmundsHall01", "outside": false, "position": [-274.4, 669.1, 135.8], "yaw": 183.7, "onFoot": 2714, "deep": 0.13, "room": 173, "ambush": true},
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "0A5A71:Skyrim.esm", "cellName": "GeirmundsHall01", "outside": false, "position": [-3386.4, 1026.4, -658.9], "yaw": 320.7, "onFoot": 10853, "deep": 0.53, "room": 216, "ambush": false},
+    {"npc": "Shadow_Bow", "role": "guard", "cell": "0A5A71:Skyrim.esm", "cellName": "GeirmundsHall01", "outside": false, "position": [-2678.6, -2187.3, -978.9], "yaw": 76.2, "onFoot": 16900, "deep": 0.82, "room": 92, "ambush": false}
+  ]},
+  {"site": "ReachcliffCave", "why": "never resets, so a small group", "cells": ["ReachcliffCave01"], "neverResets": true, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_SwordShield_Ambush", "role": "rises from the ground", "cell": "015227:Skyrim.esm", "cellName": "ReachcliffCave01", "outside": false, "position": [738.6, 4244.3, 844.6], "yaw": 359.2, "onFoot": 9286, "deep": 0.3, "room": 108, "ambush": true},
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "015227:Skyrim.esm", "cellName": "ReachcliffCave01", "outside": false, "position": [-854.3, 17.1, 64.0], "yaw": 30.0, "onFoot": 22119, "deep": 0.71, "room": 181, "ambush": false}
+  ]},
+  {"site": "ReachwaterRock", "why": "never resets, so a small group", "cells": ["ReachwaterRock01"], "neverResets": true, "holds": "2 Husk, 1 Mote", "refs": [
+    {"npc": "Husk_SwordShield", "role": "guard", "cell": "015226:Skyrim.esm", "cellName": "ReachwaterRock01", "outside": false, "position": [-1747.6, -7198.3, 855.9], "yaw": 149.4, "onFoot": 5990, "deep": 0.26, "room": 73, "ambush": false},
+    {"npc": "Husk_Sword_Ambush", "role": "rises from the ground", "cell": "015226:Skyrim.esm", "cellName": "ReachwaterRock01", "outside": false, "position": [-1240.9, -715.0, 648.1], "yaw": 186.0, "onFoot": 16187, "deep": 0.7, "room": 138, "ambush": true},
+    {"npc": "Mote", "role": "alone", "cell": "015226:Skyrim.esm", "cellName": "ReachwaterRock01", "outside": false, "position": [-1170.9, -3112.9, 1462.4], "yaw": 193.8, "onFoot": 12219, "deep": 0.53, "room": 134}
+  ]},
+  {"site": "HalldirsCairn", "why": "small, resets", "cells": ["HalldirsCairn01"], "neverResets": false, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_Sword", "role": "guard", "cell": "015265:Skyrim.esm", "cellName": "HalldirsCairn01", "outside": false, "position": [82.4, -350.0, -909.9], "yaw": 260.6, "onFoot": 5386, "deep": 0.32, "room": 158, "ambush": false},
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "015265:Skyrim.esm", "cellName": "HalldirsCairn01", "outside": false, "position": [-148.9, -1760.2, 696.0], "yaw": 2.2, "onFoot": 8897, "deep": 0.53, "room": 192, "ambush": false}
+  ]},
+  {"site": "SoljundsSinkhole", "why": "draugr under a mine", "cells": ["SoljundsSinkhole01"], "neverResets": false, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_Greatsword_Ambush", "role": "rises from the ground", "cell": "0151F3:Skyrim.esm", "cellName": "SoljundsSinkhole01", "outside": false, "position": [1030.1, 2.4, 800.8], "yaw": 165.6, "onFoot": 5481, "deep": 0.28, "room": 160, "ambush": true},
+    {"npc": "Husk_Axe", "role": "guard", "cell": "0151F3:Skyrim.esm", "cellName": "SoljundsSinkhole01", "outside": false, "position": [-1066.6, 1191.9, 673.0], "yaw": 265.6, "onFoot": 13599, "deep": 0.7, "room": 242, "ambush": false}
+  ]},
+  {"site": "ShriekwindBastion", "why": "old Nordic ruin held by vampires, resets", "cells": ["ShriekwindBastion01"], "neverResets": false, "holds": "1 Queen, 3 ElderMote, 2 Husk, 1 Shadow", "refs": [
+    {"npc": "Queen", "role": "alone with her Motes", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [5625.2, -2652.6, 4442.7], "yaw": 358.9, "onFoot": 76887, "deep": 0.96, "room": 206, "ref": "REF_Queen1"},
+    {"npc": "ElderMote", "role": "around her", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [5623.1, -3356.5, 4479.0], "yaw": 25.4, "onFoot": 78160, "deep": 0.98, "room": 71},
+    {"npc": "ElderMote", "role": "around her", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [5668.1, -1959.3, 4476.5], "yaw": 21.6, "onFoot": 76107, "deep": 0.95, "room": 97},
+    {"npc": "ElderMote", "role": "around her", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [6052.2, -2982.0, 4480.4], "yaw": 282.8, "onFoot": 77824, "deep": 0.98, "room": 66},
+    {"npc": "Husk_Bow_Cold", "role": "guard", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [-392.1, -138.0, 61.0], "yaw": 264.2, "onFoot": 13841, "deep": 0.17, "room": 247, "ambush": false},
+    {"npc": "Husk_Axe_Ambush", "role": "rises from the ground", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [-742.1, 1857.4, 1497.0], "yaw": 152.0, "onFoot": 40913, "deep": 0.51, "room": 131, "ambush": true},
+    {"npc": "Shadow_SwordShield", "role": "guard", "cell": "0A1A61:Skyrim.esm", "cellName": "ShriekwindBastion01", "outside": false, "position": [4107.2, -693.3, 3049.0], "yaw": 292.8, "onFoot": 66194, "deep": 0.83, "room": 127, "ambush": false}
+  ]},
+  {"site": "BloodskalBarrow", "why": "large barrow on Solstheim, resets", "cells": ["DLC2BloodskalBarrow01"], "neverResets": false, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "0142FC:Dragonborn.esm", "cellName": "DLC2BloodskalBarrow01", "outside": false, "position": [7852.1, -2713.7, -554.1], "yaw": 278.8, "onFoot": 15997, "deep": 0.21, "room": 65, "ambush": false},
+    {"npc": "Husk_Bow_Ambush", "role": "rises from the ground", "cell": "0142FC:Dragonborn.esm", "cellName": "DLC2BloodskalBarrow01", "outside": false, "position": [6306.7, 3280.1, -383.4], "yaw": 169.6, "onFoot": 37657, "deep": 0.48, "room": 107, "ambush": true},
+    {"npc": "Shadow_Axe", "role": "guard", "cell": "0142FC:Dragonborn.esm", "cellName": "DLC2BloodskalBarrow01", "outside": false, "position": [5235.3, 9416.4, -523.2], "yaw": 171.5, "onFoot": 63864, "deep": 0.82, "room": 147, "ambush": false}
+  ]},
+  {"site": "RannveigsFast", "why": "haunted ruin, never resets", "cells": ["RannveigsFast01"], "neverResets": true, "holds": "1 Maiden, 2 Mote, 2 Husk", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "015229:Skyrim.esm", "cellName": "RannveigsFast01", "outside": false, "position": [1215.7, 8810.7, -896.0], "yaw": 285.0, "onFoot": 19393, "deep": 0.56, "room": 347},
+    {"npc": "Mote", "role": "around her", "cell": "015229:Skyrim.esm", "cellName": "RannveigsFast01", "outside": false, "position": [416.4, 8801.8, -856.0], "yaw": 286.9, "onFoot": 18358, "deep": 0.53, "room": 342},
+    {"npc": "Mote", "role": "around her", "cell": "015229:Skyrim.esm", "cellName": "RannveigsFast01", "outside": false, "position": [893.6, 9439.9, -856.0], "yaw": 225.1, "onFoot": 19464, "deep": 0.56, "room": 81},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "015229:Skyrim.esm", "cellName": "RannveigsFast01", "outside": false, "position": [-1561.9, 6847.7, -275.1], "yaw": 156.2, "onFoot": 9880, "deep": 0.29, "room": 131, "ambush": false},
+    {"npc": "Husk_SwordShield_Ambush", "role": "rises from the ground", "cell": "015229:Skyrim.esm", "cellName": "RannveigsFast01", "outside": false, "position": [2042.4, 9573.5, -128.0], "yaw": 328.1, "onFoot": 25989, "deep": 0.75, "room": 179, "ambush": true}
+  ]},
+  {"site": "SkyboundWatch", "why": "ruined pass, resets", "cells": ["SkyboundPass01"], "neverResets": false, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "047817:Skyrim.esm", "cellName": "SkyboundPass01", "outside": false, "position": [-1621.3, -10158.7, -1634.8], "yaw": 161.3, "onFoot": 7274, "deep": 0.25, "room": 115, "ambush": false},
+    {"npc": "Husk_Bow", "role": "guard", "cell": "047817:Skyrim.esm", "cellName": "SkyboundPass01", "outside": false, "position": [-874.6, -2500.0, -774.0], "yaw": 202.3, "onFoot": 20564, "deep": 0.71, "room": 164, "ambush": false}
+  ]},
+  {"site": "WhiteRidgeBarrow", "why": "barrow on Solstheim, never resets", "cells": ["DLC2WhiteRidgeBarrow01", "DLC2WhiteRidgeBarrow02"], "neverResets": true, "holds": "2 Husk, 1 Shadow, 1 Mote", "refs": [
+    {"npc": "Husk_Battleaxe_Ambush", "role": "rises from the ground", "cell": "0142ED:Dragonborn.esm", "cellName": "DLC2WhiteRidgeBarrow01", "outside": false, "position": [5671.9, 2629.9, 504.4], "yaw": 192.9, "onFoot": 7445, "deep": 0.23, "room": 182, "ambush": true},
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "0142ED:Dragonborn.esm", "cellName": "DLC2WhiteRidgeBarrow01", "outside": false, "position": [9375.5, -806.8, -853.9], "yaw": 118.3, "onFoot": 25069, "deep": 0.78, "room": 75, "ambush": false},
+    {"npc": "Shadow_SwordShield_Poison", "role": "guard", "cell": "03C7F5:Dragonborn.esm", "cellName": "DLC2WhiteRidgeBarrow02", "outside": false, "position": [10588.5, -7922.0, -649.6], "yaw": 341.5, "onFoot": 10950, "deep": 0.59, "room": 165, "ambush": false},
+    {"npc": "Mote", "role": "alone", "cell": "0142ED:Dragonborn.esm", "cellName": "DLC2WhiteRidgeBarrow01", "outside": false, "position": [11699.1, 199.2, -862.3], "yaw": 342.2, "onFoot": 20712, "deep": 0.65, "room": 191}
+  ]},
+  {"site": "HagsEnd", "why": "Nordic ruin held by hagravens, resets", "cells": ["HagsEnd01"], "neverResets": false, "holds": "2 Husk", "refs": [
+    {"npc": "Husk_Axe_Poison_Ambush", "role": "rises from the ground", "cell": "059398:Skyrim.esm", "cellName": "HagsEnd01", "outside": false, "position": [19.9, 1262.8, -2365.5], "yaw": 219.0, "onFoot": 5285, "deep": 0.34, "room": 153, "ambush": true},
+    {"npc": "Husk_Sword", "role": "guard", "cell": "059398:Skyrim.esm", "cellName": "HagsEnd01", "outside": false, "position": [-1014.3, 697.9, -1600.3], "yaw": 103.5, "onFoot": 13254, "deep": 0.85, "room": 203, "ambush": false}
+  ]},
+  {"site": "WolfskullCave", "why": "called haunted by its neighbours, resets; not the ritual in the second cell", "cells": ["WolfskullCave01"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "0151F6:Skyrim.esm", "cellName": "WolfskullCave01", "outside": false, "position": [-1433.4, 5140.8, -1496.5], "yaw": 183.4, "onFoot": 11460, "deep": 0.86, "room": 190},
+    {"npc": "Mote", "role": "around her", "cell": "0151F6:Skyrim.esm", "cellName": "WolfskullCave01", "outside": false, "position": [-1241.1, 5869.2, -1562.9], "yaw": 193.5, "onFoot": 12801, "deep": 0.96, "room": 108},
+    {"npc": "Mote", "role": "around her", "cell": "0151F6:Skyrim.esm", "cellName": "WolfskullCave01", "outside": false, "position": [-1033.1, 5557.2, -1561.8], "yaw": 242.3, "onFoot": 12271, "deep": 0.92, "room": 99}
+  ]},
+  {"site": "IronbindBarrowOutside", "why": "before the barrow", "cells": ["IronBindBarrowExterior01", "IronBindBarrowExterior02"], "neverResets": false, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Greatsword", "role": "guard", "cell": "00901F:Skyrim.esm", "cellName": "IronBindBarrowExterior02", "outside": true, "position": [71576.4, 56975.8, -3885.9], "yaw": 201.3, "onFoot": 1272, "deep": null, "room": 252, "ambush": false},
+    {"npc": "Husk_Sword_Ambush", "role": "rises from the ground", "cell": "00901F:Skyrim.esm", "cellName": "IronBindBarrowExterior02", "outside": true, "position": [70655.8, 57063.2, -4082.5], "yaw": 229.9, "onFoot": 1878, "deep": null, "room": 114, "ambush": true},
+    {"npc": "Shadow_Axe", "role": "guard, a pair with the one before", "cell": "00901F:Skyrim.esm", "cellName": "IronBindBarrowExterior02", "outside": true, "position": [70738.9, 56783.2, -4100.6], "yaw": 222.2, "onFoot": 2240, "deep": null, "room": 85, "ambush": false}
+  ]},
+  {"site": "RagnvaldOutside", "why": "before the barrow", "cells": ["RagnvaldExterior02", "RagnvaldExterior03", "RagnvaldExterior04"], "neverResets": false, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Bow", "role": "guard", "cell": "0070E1:Skyrim.esm", "cellName": "RagnvaldExterior03", "outside": true, "position": [-177829.4, 26222.1, 593.7], "yaw": 221.8, "onFoot": 5217, "deep": null, "room": 114, "ambush": false},
+    {"npc": "Husk_SwordShield", "role": "guard", "cell": "0070E1:Skyrim.esm", "cellName": "RagnvaldExterior03", "outside": true, "position": [-176410.8, 25660.9, 428.5], "yaw": 178.5, "onFoot": 3164, "deep": null, "room": 66, "ambush": false},
+    {"npc": "Shadow_Greatsword_Ambush", "role": "rises from the ground", "cell": "0070C1:Skyrim.esm", "cellName": "RagnvaldExterior02", "outside": true, "position": [-174366.4, 28846.0, 370.4], "yaw": 62.4, "onFoot": 3543, "deep": null, "room": 247, "ambush": true}
+  ]},
+  {"site": "HalldirsCairnOutside", "why": "before the cairn", "cells": ["HalldirsCairnExterior"], "neverResets": false, "holds": "3 Husk", "refs": [
+    {"npc": "Husk_Battleaxe", "role": "guard", "cell": "009CC5:Skyrim.esm", "cellName": "HalldirsCairnExterior", "outside": true, "position": [-43969.5, -96999.4, 149.3], "yaw": 192.1, "onFoot": 4115, "deep": null, "room": 200, "ambush": false},
+    {"npc": "Husk_Bow_Ambush", "role": "rises from the ground", "cell": "009CC5:Skyrim.esm", "cellName": "HalldirsCairnExterior", "outside": true, "position": [-42740.8, -96648.0, 9.2], "yaw": 138.0, "onFoot": 1592, "deep": null, "room": 179, "ambush": true},
+    {"npc": "Husk_Axe", "role": "guard, a pair with the one before", "cell": "009CC5:Skyrim.esm", "cellName": "HalldirsCairnExterior", "outside": true, "position": [-42581.1, -96865.1, 11.2], "yaw": 138.9, "onFoot": 1592, "deep": null, "room": 323, "ambush": false}
+  ]},
+  {"site": "VolskyggeOutside", "why": "before the barrow", "cells": ["VolskyggeExterior04", "VolskyggeExterior02", "VolskyggeExterior03", "VolskyggeExterior01"], "neverResets": false, "holds": "2 Husk, 1 Shadow", "refs": [
+    {"npc": "Husk_Sword", "role": "guard", "cell": "006EE6:Skyrim.esm", "cellName": "VolskyggeExterior03", "outside": true, "position": [-131248.3, 92271.4, -7080.4], "yaw": 76.7, "onFoot": 2205, "deep": null, "room": 386, "ambush": false},
+    {"npc": "Husk_Battleaxe_Cold_Ambush", "role": "rises from the ground", "cell": "006EE6:Skyrim.esm", "cellName": "VolskyggeExterior03", "outside": true, "position": [-132344.8, 94076.5, -6614.8], "yaw": 7.0, "onFoot": 10695, "deep": null, "room": 270, "ambush": true},
+    {"npc": "Shadow_Greatsword", "role": "guard", "cell": "006EE6:Skyrim.esm", "cellName": "VolskyggeExterior03", "outside": true, "position": [-131619.1, 94049.6, -6758.0], "yaw": 25.2, "onFoot": 10008, "deep": null, "room": 364, "ambush": false}
+  ]},
+  {"site": "ArcwindPoint", "why": "ruined Nordic town in the mountains", "cells": ["ArcwindPointExterior03", "ArcwindPointExterior09", "ArcwindPointExterior10"], "neverResets": false, "holds": "1 Queen, 3 ElderMote", "refs": [
+    {"npc": "Queen", "role": "alone with her Motes", "cell": "0098D7:Skyrim.esm", "cellName": "ArcwindPointExterior10", "outside": true, "position": [71457.8, -104196.2, 17355.1], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 289, "ref": "REF_Queen2"},
+    {"npc": "ElderMote", "role": "around her", "cell": "0098D7:Skyrim.esm", "cellName": "ArcwindPointExterior10", "outside": true, "position": [71658.7, -103429.3, 17496.0], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 512},
+    {"npc": "ElderMote", "role": "around her", "cell": "0098D7:Skyrim.esm", "cellName": "ArcwindPointExterior10", "outside": true, "position": [72158.1, -104154.4, 17390.6], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 246},
+    {"npc": "ElderMote", "role": "around her", "cell": "0098D7:Skyrim.esm", "cellName": "ArcwindPointExterior10", "outside": true, "position": [70890.7, -103829.3, 17506.1], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 91}
+  ]},
+  {"site": "WaywardPass", "why": "empty foggy pass", "cells": ["WaywardPassExterior"], "neverResets": false, "holds": "1 Queen, 3 ElderMote", "refs": [
+    {"npc": "Queen", "role": "alone with her Motes", "cell": "008FE0:Skyrim.esm", "cellName": "WaywardPassExterior", "outside": true, "position": [75914.7, 64192.0, -893.3], "yaw": 355.3, "onFoot": 1617, "deep": null, "room": 203, "ref": "REF_Queen3"},
+    {"npc": "ElderMote", "role": "around her", "cell": "008FE0:Skyrim.esm", "cellName": "WaywardPassExterior", "outside": true, "position": [75797.3, 64896.0, -982.7], "yaw": 353.7, "onFoot": 2820, "deep": null, "room": 241},
+    {"npc": "ElderMote", "role": "around her", "cell": "008FE0:Skyrim.esm", "cellName": "WaywardPassExterior", "outside": true, "position": [76001.9, 63641.2, -784.1], "yaw": 358.1, "onFoot": 1183, "deep": null, "room": 96},
+    {"npc": "ElderMote", "role": "around her", "cell": "008FE0:Skyrim.esm", "cellName": "WaywardPassExterior", "outside": true, "position": [76224.0, 64381.3, -802.2], "yaw": 6.9, "onFoot": 2181, "deep": null, "room": 64}
+  ]},
+  {"site": "DeepFolkCrossing", "why": "remote ruined bridge", "cells": ["DeepFolkCrossingExterior02", "DeepFolkCrossingExterior01"], "neverResets": false, "holds": "1 Queen, 3 ElderMote", "refs": [
+    {"npc": "Queen", "role": "alone with her Motes", "cell": "006FC8:Skyrim.esm", "cellName": "DeepFolkCrossingExterior02", "outside": true, "position": [-169408.6, 64508.7, -2813.0], "yaw": 354.4, "onFoot": 2116, "deep": null, "room": 283, "ref": "REF_Queen4"},
+    {"npc": "ElderMote", "role": "around her", "cell": "006FC8:Skyrim.esm", "cellName": "DeepFolkCrossingExterior02", "outside": true, "position": [-168889.4, 65104.8, -2802.3], "yaw": 0.2, "onFoot": 1955, "deep": null, "room": 153},
+    {"npc": "ElderMote", "role": "around her", "cell": "006FC8:Skyrim.esm", "cellName": "DeepFolkCrossingExterior02", "outside": true, "position": [-170119.2, 64391.0, -2751.8], "yaw": 346.3, "onFoot": 2221, "deep": null, "room": 194},
+    {"npc": "ElderMote", "role": "around her", "cell": "006FC8:Skyrim.esm", "cellName": "DeepFolkCrossingExterior02", "outside": true, "position": [-169494.5, 65237.1, -2856.4], "yaw": 354.2, "onFoot": 2504, "deep": null, "room": 368}
+  ]},
+  {"site": "PinefrostTower", "why": "ruined tower in snowy woods", "cells": ["PinefrostTowerExterior03", "PinefrostTowerExterior01", "PinefrostTowerExterior04", "PinefrostTowerExterior02"], "neverResets": false, "holds": "1 Queen, 3 ElderMote", "refs": [
+    {"npc": "Queen", "role": "alone with her Motes", "cell": "006EAA:Skyrim.esm", "cellName": "PinefrostTowerExterior01", "outside": true, "position": [-141354.7, 100245.3, -4586.7], "yaw": 58.6, "onFoot": 4053, "deep": null, "room": 512, "ref": "REF_Queen5"},
+    {"npc": "ElderMote", "role": "around her", "cell": "006EAA:Skyrim.esm", "cellName": "PinefrostTowerExterior01", "outside": true, "position": [-142016.0, 99989.3, -4592.2], "yaw": 52.1, "onFoot": 3133, "deep": null, "room": 220},
+    {"npc": "ElderMote", "role": "around her", "cell": "006EAA:Skyrim.esm", "cellName": "PinefrostTowerExterior01", "outside": true, "position": [-141510.3, 99503.3, -4432.3], "yaw": 81.7, "onFoot": 3619, "deep": null, "room": 398},
+    {"npc": "ElderMote", "role": "around her", "cell": "006EAA:Skyrim.esm", "cellName": "PinefrostTowerExterior01", "outside": true, "position": [-140928.0, 99648.0, -4372.0], "yaw": 80.0, "onFoot": 4453, "deep": null, "room": 512}
+  ]},
+  {"site": "SkybornAltar", "why": "misty wispmother site no other mod uses", "cells": ["SkybornAltarExterior01"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "00943A:Skyrim.esm", "cellName": "SkybornAltarExterior01", "outside": true, "position": [-6079.4, 47356.3, 278.6], "yaw": 214.7, "onFoot": 1218, "deep": null, "room": 299},
+    {"npc": "Mote", "role": "around her", "cell": "00943A:Skyrim.esm", "cellName": "SkybornAltarExterior01", "outside": true, "position": [-5362.9, 47681.5, 392.1], "yaw": 173.6, "onFoot": 409, "deep": null, "room": 101},
+    {"npc": "Mote", "role": "around her", "cell": "00943A:Skyrim.esm", "cellName": "SkybornAltarExterior01", "outside": true, "position": [-6256.0, 48055.2, 360.4], "yaw": 254.0, "onFoot": 1182, "deep": null, "room": 117}
+  ]},
+  {"site": "ReachClearing", "why": "wispmother clearing no other mod uses", "cells": ["POIReach19"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "00709C:Skyrim.esm", "cellName": "POIReach19", "outside": true, "position": [-149349.3, 35530.7, 500.7], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 301},
+    {"npc": "Mote", "role": "around her", "cell": "00709C:Skyrim.esm", "cellName": "POIReach19", "outside": true, "position": [-149290.7, 34752.0, 546.7], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 197},
+    {"npc": "Mote", "role": "around her", "cell": "00709C:Skyrim.esm", "cellName": "POIReach19", "outside": true, "position": [-150037.3, 35818.7, 553.1], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 121}
+  ]},
+  {"site": "WindwardRuins", "why": "snowed-in ruin", "cells": ["WindwardRuinsExterior"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "008F15:Skyrim.esm", "cellName": "WindwardRuinsExterior", "outside": true, "position": [18277.0, 91929.3, -11890.0], "yaw": 241.2, "onFoot": 1637, "deep": null, "room": 365},
+    {"npc": "Mote", "role": "around her", "cell": "008F15:Skyrim.esm", "cellName": "WindwardRuinsExterior", "outside": true, "position": [18188.6, 91144.5, -11885.8], "yaw": 220.2, "onFoot": 1581, "deep": null, "room": 395},
+    {"npc": "Mote", "role": "around her", "cell": "008F15:Skyrim.esm", "cellName": "WindwardRuinsExterior", "outside": true, "position": [17602.4, 91645.0, -11893.6], "yaw": 243.4, "onFoot": 2389, "deep": null, "room": 512}
+  ]},
+  {"site": "FolgunthurOutside", "why": "marsh fog around a barrow", "cells": ["FolgunthurExterior03", "FolgunthurExterior01", "FolgunthurExterior04"], "neverResets": false, "holds": "1 Maiden, 3 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "0092FB:Skyrim.esm", "cellName": "FolgunthurExterior01", "outside": true, "position": [-51322.9, 88104.2, -13745.4], "yaw": 226.0, "onFoot": 7575, "deep": null, "room": 512},
+    {"npc": "Mote", "role": "around her", "cell": "0092FB:Skyrim.esm", "cellName": "FolgunthurExterior01", "outside": true, "position": [-50540.4, 88058.6, -13654.7], "yaw": 218.4, "onFoot": 6500, "deep": null, "room": 342},
+    {"npc": "Mote", "role": "around her", "cell": "0092FB:Skyrim.esm", "cellName": "FolgunthurExterior01", "outside": true, "position": [-50897.6, 88703.6, -13648.0], "yaw": 228.0, "onFoot": 6957, "deep": null, "room": 295},
+    {"npc": "Mote", "role": "around her", "cell": "0092FB:Skyrim.esm", "cellName": "FolgunthurExterior01", "outside": true, "position": [-51692.2, 87491.9, -13837.8], "yaw": 224.1, "onFoot": 7988, "deep": null, "room": 84}
+  ]},
+  {"site": "MovarthsMarsh", "why": "marsh fog", "cells": ["MovarthsLairExterior02", "MovarthsLairExterior01"], "neverResets": false, "holds": "1 Maiden, 3 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "009359:Skyrim.esm", "cellName": "MovarthsLairExterior01", "outside": true, "position": [-29991.9, 75892.9, -12926.5], "yaw": 126.3, "onFoot": 6153, "deep": null, "room": 314},
+    {"npc": "Mote", "role": "around her", "cell": "009359:Skyrim.esm", "cellName": "MovarthsLairExterior01", "outside": true, "position": [-29290.7, 75520.0, -12810.0], "yaw": 124.2, "onFoot": 6916, "deep": null, "room": 260},
+    {"npc": "Mote", "role": "around her", "cell": "009359:Skyrim.esm", "cellName": "MovarthsLairExterior01", "outside": true, "position": [-30604.6, 75640.1, -12908.4], "yaw": 141.9, "onFoot": 6569, "deep": null, "room": 178},
+    {"npc": "Mote", "role": "around her", "cell": "009359:Skyrim.esm", "cellName": "MovarthsLairExterior01", "outside": true, "position": [-29907.6, 75283.4, -12869.1], "yaw": 135.2, "onFoot": 6925, "deep": null, "room": 104}
+  ]},
+  {"site": "WidowsWatchRuins", "why": "ruined watchtower", "cells": ["WidowsWatchRuinsExterior02", "WidowsWatchRuinsExterior01"], "neverResets": false, "holds": "1 Maiden, 3 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "0091DF:Skyrim.esm", "cellName": "WidowsWatchRuinsExterior01", "outside": true, "position": [-102819.5, 125596.4, -12651.2], "yaw": 38.4, "onFoot": 14162, "deep": null, "room": 388},
+    {"npc": "Mote", "role": "around her", "cell": "0091DF:Skyrim.esm", "cellName": "WidowsWatchRuinsExterior01", "outside": true, "position": [-102588.0, 124890.6, -12382.2], "yaw": 50.0, "onFoot": 13209, "deep": null, "room": 192},
+    {"npc": "Mote", "role": "around her", "cell": "0091DF:Skyrim.esm", "cellName": "WidowsWatchRuinsExterior01", "outside": true, "position": [-103173.3, 126270.7, -12837.3], "yaw": 27.8, "onFoot": 14176, "deep": null, "room": 295},
+    {"npc": "Mote", "role": "around her", "cell": "0091DF:Skyrim.esm", "cellName": "WidowsWatchRuinsExterior01", "outside": true, "position": [-102590.9, 126136.4, -12739.4], "yaw": 36.1, "onFoot": 14635, "deep": null, "room": 66}
+  ]},
+  {"site": "ColdRockPass", "why": "mountain pass", "cells": ["ColdRockPassExterior02", "ColdRockPassExterior01"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "0094C8:Skyrim.esm", "cellName": "ColdRockPassExterior01", "outside": true, "position": [-47346.5, 30472.8, -2517.5], "yaw": 189.1, "onFoot": 5925, "deep": null, "room": 328},
+    {"npc": "Mote", "role": "around her", "cell": "0094C8:Skyrim.esm", "cellName": "ColdRockPassExterior01", "outside": true, "position": [-48037.4, 30838.3, -2445.8], "yaw": 210.1, "onFoot": 4634, "deep": null, "room": 169},
+    {"npc": "Mote", "role": "around her", "cell": "0094C8:Skyrim.esm", "cellName": "ColdRockPassExterior01", "outside": true, "position": [-48106.7, 30384.0, -2469.5], "yaw": 206.3, "onFoot": 4893, "deep": null, "room": 94}
+  ]},
+  {"site": "YorgrimOverlook", "why": "snowy overlook with a ruin", "cells": ["YorgrimOverlookExterior02", "YorgrimOverlookExterior03", "YorgrimOverlookExterior04"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "009039:Skyrim.esm", "cellName": "YorgrimOverlookExterior02", "outside": true, "position": [93107.1, 51425.2, -4207.1], "yaw": 216.0, "onFoot": 2531, "deep": null, "room": 380},
+    {"npc": "Mote", "role": "around her", "cell": "009039:Skyrim.esm", "cellName": "YorgrimOverlookExterior02", "outside": true, "position": [93824.0, 51594.7, -4086.7], "yaw": 198.0, "onFoot": 1738, "deep": null, "room": 263},
+    {"npc": "Mote", "role": "around her", "cell": "009039:Skyrim.esm", "cellName": "YorgrimOverlookExterior02", "outside": true, "position": [93333.3, 50730.7, -4238.8], "yaw": 202.5, "onFoot": 3177, "deep": null, "room": 91}
+  ]},
+  {"site": "RoadsideRuins", "why": "ruin in the misty pine forest", "cells": ["RoadsideRuinsExterior"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "009C41:Skyrim.esm", "cellName": "RoadsideRuinsExterior", "outside": true, "position": [-42472.2, -79481.0, -3432.6], "yaw": 128.0, "onFoot": 3069, "deep": null, "room": 306},
+    {"npc": "Mote", "role": "around her", "cell": "009C41:Skyrim.esm", "cellName": "RoadsideRuinsExterior", "outside": true, "position": [-42600.2, -78761.6, -3276.5], "yaw": 89.9, "onFoot": 1881, "deep": null, "room": 66},
+    {"npc": "Mote", "role": "around her", "cell": "009C41:Skyrim.esm", "cellName": "RoadsideRuinsExterior", "outside": true, "position": [-41875.2, -79062.5, -3300.0], "yaw": 101.2, "onFoot": 2439, "deep": null, "room": 258}
+  ]},
+  {"site": "SouthernRift", "why": "remote corner of the autumn forest", "cells": ["POIFallForest14", "POIFallForest27", "POIFallForest26"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "00BD6D:Skyrim.esm", "cellName": "POIFallForest26", "outside": true, "position": [206898.6, -117317.2, 12477.4], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 314},
+    {"npc": "Mote", "role": "around her", "cell": "00BD6D:Skyrim.esm", "cellName": "POIFallForest26", "outside": true, "position": [207002.7, -118090.7, 12477.3], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 512},
+    {"npc": "Mote", "role": "around her", "cell": "00BD6D:Skyrim.esm", "cellName": "POIFallForest26", "outside": true, "position": [207353.4, -116715.0, 12564.7], "yaw": 0.0, "onFoot": 0, "deep": null, "room": 122}
+  ]},
+  {"site": "EasternRift", "why": "remote corner of the autumn forest", "cells": ["FallowstoneCaveExterior02", "LostProspectMineExterior02"], "neverResets": false, "holds": "1 Maiden, 3 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "00BC68:Skyrim.esm", "cellName": "FallowstoneCaveExterior02", "outside": true, "position": [193050.8, -84073.0, 9699.6], "yaw": 262.6, "onFoot": 150, "deep": null, "room": 303},
+    {"npc": "Mote", "role": "around her", "cell": "00BC68:Skyrim.esm", "cellName": "FallowstoneCaveExterior02", "outside": true, "position": [192605.9, -83555.4, 9689.7], "yaw": 308.7, "onFoot": 1418, "deep": null, "room": 89},
+    {"npc": "Mote", "role": "around her", "cell": "00BC68:Skyrim.esm", "cellName": "FallowstoneCaveExterior02", "outside": true, "position": [192625.2, -84462.0, 9623.2], "yaw": 235.5, "onFoot": 723, "deep": null, "room": 427},
+    {"npc": "Mote", "role": "around her", "cell": "00BC68:Skyrim.esm", "cellName": "FallowstoneCaveExterior02", "outside": true, "position": [193009.2, -84590.0, 9692.5], "yaw": 201.8, "onFoot": 723, "deep": null, "room": 113}
+  ]},
+  {"site": "WitchmistGrove", "why": "steam of the hot springs", "cells": ["WitchmistGroveExterior"], "neverResets": false, "holds": "1 Maiden, 2 Mote", "refs": [
+    {"npc": "Maiden", "role": "alone with her Motes", "cell": "00B9E3:Skyrim.esm", "cellName": "WitchmistGroveExterior", "outside": true, "position": [133946.1, -2213.1, -9811.3], "yaw": 344.6, "onFoot": 1237, "deep": null, "room": 301},
+    {"npc": "Mote", "role": "around her", "cell": "00B9E3:Skyrim.esm", "cellName": "WitchmistGroveExterior", "outside": true, "position": [133749.9, -2920.3, -9773.4], "yaw": 295.2, "onFoot": 522, "deep": null, "room": 304},
+    {"npc": "Mote", "role": "around her", "cell": "00B9E3:Skyrim.esm", "cellName": "WitchmistGroveExterior", "outside": true, "position": [134528.0, -2634.7, -9775.3], "yaw": 33.4, "onFoot": 585, "deep": null, "room": 277}
+  ]}
+ ]
+}

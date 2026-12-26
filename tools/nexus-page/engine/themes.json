@@ -1,0 +1,8 @@
+{
+  "void":   {"ink": "#070708", "panel": "#0e0e11", "bone": "#efe9df", "line": "#a9a39b", "accent": "#f0672a", "accent2": "#6f7c92", "seed": 7,  "bead": -38,  "glyph": "ember"},
+  "frost":  {"ink": "#05080b", "panel": "#0b1016", "bone": "#e8eef2", "line": "#97a3ad", "accent": "#5bb4e5", "accent2": "#7d7f9a", "seed": 23, "bead": -140, "glyph": "snow"},
+  "verdant":{"ink": "#05080a", "panel": "#0b1112", "bone": "#e6eeec", "line": "#97a5a4", "accent": "#5cc7a4", "accent2": "#7a7f6a", "seed": 41, "bead": -120, "glyph": "leaf"},
+  "gold":   {"ink": "#080705", "panel": "#11100c", "bone": "#f1ebdd", "line": "#aba392", "accent": "#e3b04b", "accent2": "#7b8290", "seed": 58, "bead": -50,  "glyph": "lantern"},
+  "crimson":{"ink": "#090506", "panel": "#120c0e", "bone": "#f0e6e4", "line": "#ab9c9b", "accent": "#e0414f", "accent2": "#77748c", "seed": 77, "bead": -28,  "glyph": "blade"},
+  "steel":  {"ink": "#07080a", "panel": "#0e1014", "bone": "#e9ecf0", "line": "#9ba1ab", "accent": "#8fa8ff", "accent2": "#7c8794", "seed": 90, "bead": -60,  "glyph": "gear"}
+}

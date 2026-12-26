@@ -1,0 +1,90 @@
+{# Your page. {{blocks}} become graphics, <<text like this>> is for you to replace, everything else is plain Nexus BBCode.
+   Move, repeat or delete any section. Every block is explained in README.md. #}
+{{hero}}
+
+[b]<<Two or three sentences: what the mod does and why someone would want it.>>[/b]
+
+{{heading: overview}}
+
+<<What changes in the game, from the player's side. Keep it to one or two short paragraphs.>>
+
+{{heading: features}}
+
+[list]
+[*][b]<<Feature.>>[/b] <<What it means for the player.>>
+[*][b]<<Feature.>>[/b] <<What it means for the player.>>
+[*][b]<<Feature.>>[/b] <<What it means for the player.>>
+[/list]
+
+{{sub: first}}
+{{side: detail}}<<Text that runs beside a small picture. Write enough to pass the bottom of the picture, about eight lines on a computer; the next heading then starts below it.>>
+
+{{sub: second}}
+<<A feature that needs a paragraph of its own.>>
+
+{{heading: gallery}}
+
+{# One wide picture. It opens full size when clicked. #}
+{{image: main}}
+
+{# Two side by side, under each other on a phone. Good for before and after. #}
+{{pair: before | after}}
+
+{{heading: videos}}
+
+{# A wide card with your own picture. It opens YouTube. #}
+{{video: trailer}}
+
+{# Two half-width cards. #}
+{{videos: showcase | guide}}
+
+{# Or players inside the page. Nexus draws each at half width, so use them in twos. #}
+{{embed: showcase | guide}}
+
+{{heading: requirements}}
+
+[list]
+[*][url=https://skse.silverlock.org/]SKSE64[/url], the build for your game version
+[*][url=https://www.nexusmods.com/skyrimspecialedition/mods/32444]Address Library for SKSE Plugins[/url]
+[*][url=<<link>>]<<Another mod>>[/url] <<(optional) and what it is for>>
+[/list]
+
+{{heading: installation}}
+
+[list=1]
+[*]Install the requirements above.
+[*]Install this mod with your mod manager.
+[*]Start the game through SKSE.
+[/list]
+
+[b]Updating:[/b] <<Can the new version replace the old one in a running game?>>
+[b]Removing:[/b] <<Is it safe to remove in a running game?>>
+
+{{heading: compatibility}}
+
+[b]Game versions:[/b] <<SE, AE, VR>>
+[b]Works with:[/b] <<…>>
+[b]Does not work with:[/b] <<…>>
+
+{{heading: faq}}
+
+[b]<<A question people really ask?>>[/b]
+<<The answer.>>
+
+[b]<<Another question?>>[/b]
+<<The answer.>>
+
+{{heading: credits}}
+
+<<Who helped, whose work you used, and the license.>>
+
+{{buttons: github | discord | bugs}}
+
+{{separator}}
+
+[center][b]Русский[/b][/center]
+[spoiler]
+{{include: description.ru.bbcode}}
+[/spoiler]
+
+{{end}}

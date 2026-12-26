@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%%TITLE%%: Nexus page preview</title>
+<style>
+  /* Column width, colours and type of a Nexus description, as measured by Mod Description Workbench (MIT, ifBars). */
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #18181b; color: #f1f1f1; font: 300 14px/1.5 Inter, "Segoe UI", sans-serif; }
+  .bar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px; background: #0e0e11; border-bottom: 1px solid #3e3e47; }
+  .bar strong { font-weight: 600; margin-right: auto; }
+  .bar button { font: inherit; font-weight: 500; color: #f1f1f1; background: #29292e; border: 1px solid #52525b; border-radius: 4px; padding: 6px 12px; cursor: pointer; }
+  .bar button[aria-pressed="true"] { background: #f1f1f1; color: #18181b; }
+  .bar button:focus-visible { outline: 2px solid #d98f40; outline-offset: 2px; }
+  .nexus { max-width: 1240px; margin: 0 auto; padding: 24px clamp(15px, 11.29%, 140px) 48px; background: #29292e; letter-spacing: .3px; overflow-wrap: break-word; }
+  .phone .nexus { width: 375px; padding: 15px 15px 40px; font-size: 13px; }
+  .nexus img { max-width: 100%; height: auto; vertical-align: baseline; }
+  .nexus img.left { float: left; margin: 0 1em 1em 0; }
+  .nexus img.right { float: right; margin: 0 0 1em 1em; }
+  .nexus a { color: #d98f40; font-weight: 500; text-decoration: none; }
+  .nexus a:hover { text-decoration: underline; }
+  .nexus b { font-weight: 700; }
+  .nexus ul, .nexus ol { margin: 0 0 1em 15px; padding: 0 0 0 15px; }
+  .nexus li { margin: 0 0 10px; }
+  .nexus ul > li { margin-left: 20px; }
+  .nexus h2 { margin: 0 0 4px; font-size: 28px; font-weight: 400; color: #e1e1e1; }
+  .nexus hr { height: 1px; border: 0; border-bottom: 1px solid #e1e1e1; margin: 25px 0 0; }
+  .nexus pre { margin: .5em 0; padding: 1em; background: #3e3e47; border-radius: 6px; font: .9em Consolas, monospace; white-space: pre-wrap; }
+  .nexus .quote { margin: 10px 0 15px; padding: 25px; border-left: 5.6px solid #d98f40; background: #383838; color: #e1e1e1; font-style: italic; }
+  .nexus summary { list-style: none; }
+  .nexus summary b { display: inline-block; padding: 3px; border: 1px solid #000; border-radius: 3px; background: #454545; color: #e6e6e6; font-size: 11px; font-weight: 300; cursor: pointer; }
+  .nexus .hidden { margin: 5px; padding: 5px; border: 1px dashed #3b3b3b; }
+  .s1 { font-size: 10px; } .s2 { font-size: 13px; } .s3 { font-size: 16px; } .s4 { font-size: 18px; } .s5 { font-size: 24px; } .s6 { font-size: 32px; }
+  .yt { position: relative; display: inline-block; width: 49%; padding-bottom: 30%; background: #18181b; border: 1px solid #3e3e47; }
+  .yt > span { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; color: #a1a1aa; }
+</style>
+</head>
+<body>
+<div class="bar">
+  <strong>%%TITLE%%</strong>
+  <button type="button" data-view="desktop" aria-pressed="true">Desktop</button>
+  <button type="button" data-view="phone" aria-pressed="false">Phone</button>
+  <button type="button" id="copy">Copy BBCode</button>
+</div>
+<main class="nexus">%%PAGE%%</main>
+<textarea id="code" hidden readonly>%%BBCODE%%</textarea>
+<script>
+  const views = document.querySelectorAll('[data-view]');
+  views.forEach(b => b.onclick = () => {
+    document.body.classList.toggle('phone', b.dataset.view === 'phone');
+    views.forEach(v => v.setAttribute('aria-pressed', v === b));
+  });
+  if (location.hash === '#phone') views[1].click();
+  const copy = document.getElementById('copy'), code = document.getElementById('code');
+  copy.onclick = async () => {
+    let ok = true;
+    try { await navigator.clipboard.writeText(code.value); }
+    catch { code.hidden = false; code.select(); ok = document.execCommand('copy'); code.hidden = true; }
+    copy.textContent = ok ? 'Copied' : 'Could not copy: open description.bbcode';
+    setTimeout(() => copy.textContent = 'Copy BBCode', 2000);
+  };
+</script>
+</body>
+</html>

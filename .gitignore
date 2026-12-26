@@ -1,0 +1,12 @@
+build/
+dist/
+__pycache__/
+# a plain copy of alandtse/CommonLibSSE-NG 19.0.0: clone it here, with submodules
+extern/CommonLibSSE-NG/
+# made from Skyrim's own files by tools/make_sounds.py and tools/make_textures.py, so not ours to publish here
+data/Sound/
+data/textures/TerrorsOfTheVoid/draugr_armor.dds
+data/textures/TerrorsOfTheVoid/draugr_arrow.dds
+data/textures/TerrorsOfTheVoid/wisp_cloth.dds
+# drawn by tools/nexus-page/build.py
+tools/nexus-page/**/out/

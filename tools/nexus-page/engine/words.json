@@ -1,0 +1,23 @@
+{
+  "overview":      {"en": "OVERVIEW",      "ru": "ОПИСАНИЕ",      "icon": "overview"},
+  "features":      {"en": "FEATURES",      "ru": "ВОЗМОЖНОСТИ",   "icon": "features"},
+  "creatures":     {"en": "CREATURES",     "ru": "СУЩЕСТВА",      "icon": "creatures"},
+  "loot":          {"en": "LOOT",          "ru": "ДОБЫЧА",        "icon": "loot"},
+  "locations":     {"en": "LOCATIONS",     "ru": "МЕСТА",         "icon": "places"},
+  "how-it-works":  {"en": "HOW IT WORKS",  "ru": "КАК ЭТО РАБОТАЕТ", "icon": "process"},
+  "gallery":       {"en": "GALLERY",       "ru": "ГАЛЕРЕЯ",       "icon": "gallery"},
+  "videos":        {"en": "VIDEOS",        "ru": "ВИДЕО",         "icon": "videos"},
+  "requirements":  {"en": "REQUIREMENTS",  "ru": "ТРЕБОВАНИЯ",    "icon": "requirements"},
+  "installation":  {"en": "INSTALLATION",  "ru": "УСТАНОВКА",     "icon": "installation"},
+  "settings":      {"en": "SETTINGS",      "ru": "НАСТРОЙКИ",     "icon": "settings"},
+  "compatibility": {"en": "COMPATIBILITY", "ru": "СОВМЕСТИМОСТЬ", "icon": "compatibility"},
+  "performance":   {"en": "PERFORMANCE",   "ru": "ПРОИЗВОДИТЕЛЬНОСТЬ", "icon": "performance"},
+  "known-issues":  {"en": "KNOWN ISSUES",  "ru": "ИЗВЕСТНЫЕ ПРОБЛЕМЫ", "icon": "issues"},
+  "faq":           {"en": "QUESTIONS",     "ru": "ВОПРОСЫ",       "icon": "faq"},
+  "recommended":   {"en": "GOES WELL WITH", "ru": "РЕКОМЕНДУЕМ",  "icon": "recommended"},
+  "changelog":     {"en": "CHANGELOG",     "ru": "ИЗМЕНЕНИЯ",     "icon": "changelog"},
+  "languages":     {"en": "LANGUAGES",     "ru": "ЯЗЫКИ",         "icon": "languages"},
+  "permissions":   {"en": "PERMISSIONS",   "ru": "РАЗРЕШЕНИЯ",    "icon": "permissions"},
+  "support":       {"en": "SUPPORT",       "ru": "ПОДДЕРЖКА",     "icon": "support"},
+  "credits":       {"en": "CREDITS",       "ru": "БЛАГОДАРНОСТИ", "icon": "credits"}
+}

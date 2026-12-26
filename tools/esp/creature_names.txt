@@ -1,0 +1,9 @@
+# Creature names for Text(en, ru) in Creatures.cs: English, a tab, Russian. Reference only, nothing reads this file.
+# The Russian still needs a check by a native speaker.
+Void Husk	Оболочка Пустоты
+Void Shadow	Тень Пустоты
+Void Spectre	Призрак Пустоты
+Void King	Король Пустоты
+Void Maiden	Дева Пустоты
+Void Queen	Королева Пустоты
+Void Mote	Частица Пустоты

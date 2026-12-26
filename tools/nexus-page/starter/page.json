@@ -1,0 +1,38 @@
+{
+  "mod_id": null,
+  "game": "skyrimspecialedition",
+
+  "theme": {"base": "steel"},
+
+  "hero": {
+    "title": ["YOUR MOD", "NAME HERE"],
+    "tagline": {"en": "<<What it does, in one short line>>", "ru": "<<То же самое по-русски>>"},
+    "picture": null
+  },
+
+  "headings": {},
+
+  "subheadings": {
+    "first":  {"en": "First feature",  "ru": "Первая возможность", "icon": "features"},
+    "second": {"en": "Second feature", "ru": "Вторая возможность", "icon": "features"}
+  },
+
+  "images": {
+    "main":   {"file": null, "caption": {"en": "<<What this picture shows>>"}},
+    "before": {"file": null, "caption": {"en": "Before"}},
+    "after":  {"file": null, "caption": {"en": "After"}},
+    "detail": {"file": null}
+  },
+
+  "videos": {
+    "trailer":  {"youtube": "", "title": {"en": "TRAILER"}, "picture": null},
+    "showcase": {"youtube": "", "title": {"en": "SHOWCASE"}, "picture": null},
+    "guide":    {"youtube": "", "title": {"en": "SETUP GUIDE"}, "picture": null}
+  },
+
+  "buttons": {
+    "github":  {"label": "GITHUB", "url": ""},
+    "discord": {"label": "DISCORD", "url": ""},
+    "bugs":    {"label": "BUG REPORTS", "url": ""}
+  }
+}

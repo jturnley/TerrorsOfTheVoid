@@ -1,0 +1,26 @@
+# Terrors of the Void. One text per line: key, a tab, the text. Keep %u, %s and %% as they are.
+darkness_intensity	Darkness Intensity
+darkness_intensity_tooltip	How much the creatures, their attacks and the two rings dim their surroundings. It also scales the night of a fight against Husks; at 0% there is none.
+enabled	Enabled
+enabled_tooltip	Turns off only what Dark Light draws. The creatures and their attacks stay in the game.
+eye_brightness	Eye Brightness
+eye_color	Eye Color
+eye_color_tooltip	Husks with a cold weapon always have pale blue eyes, those with a poisoned one sickly green eyes.
+husk_darkness	Husk Darkness
+husk_darkness_tooltip	How much light a Husk takes away. Low values leave only a dimness around the eyes, high ones a black figure.
+husk_spread	Husk Spread
+husk_spread_tooltip	How far a Husk's darkness spreads from where its body would be, in game units.
+name	Terrors of the Void
+night_inside	Night Inside
+night_outside	Night Outside
+night_tooltip	How dark the whole world turns while Husks fight you. A torch or Candlelight holds the night off close to you. 0 turns it off.
+reset	Restore Defaults
+section_creatures	Creatures
+smoke_density	Smoke Density
+smoke_reach	Smoke Reach
+smoke_reach_tooltip	How far the smoke streams from the skin of Maidens and Motes, in game units. Husks have settings of their own.
+status	Creatures drawn as darkness now: %u
+status_level	%s, level %u
+status_no_dark_light	Dark Light is missing, too old or off, so the creatures keep their plain black models. TerrorsOfTheVoid.log and DarkLight.log say why.
+status_no_plugin	TerrorsOfTheVoid.esp is not active, so there are no creatures of the Void.
+status_not_drawing	Dark Light is not drawing now. Its own menu page says why.
